@@ -379,13 +379,19 @@ const cardsDir = new URL('profile/cards/', root);
 await rm(cardsDir, { recursive: true, force: true });
 await mkdir(cardsDir, { recursive: true });
 
+// File names carry a hash of the card, so a changed card gets a new URL and is never served from cache.
+// A ?v= query does not work: GitHub drops it when redirecting to the raw file.
+const files = {};
 async function write(name, draw) {
   for (const mode of ['light', 'dark']) {
-    await writeFile(new URL(`${name}-${mode}.svg`, cardsDir), await draw(config.colors[mode], mode));
+    const svg = await draw(config.colors[mode], mode);
+    const file = `${name}-${createHash('sha1').update(svg).digest('hex').slice(0, 8)}-${mode}.svg`;
+    files[`${name}-${mode}`] = file;
+    await writeFile(new URL(file, cardsDir), svg);
   }
 }
 const picture = (name, width, alt) =>
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${esc(alt)}"></picture>`;
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${files[`${name}-dark`]}"><img src="profile/cards/${files[`${name}-light`]}" width="${width}" alt="${esc(alt)}"></picture>`;
 const linked = (url, html) => `<a href="${esc(url)}">${html}</a>`;
 const row = (...items) => `<p align="center">${items.join(' ')}</p>`;
 
