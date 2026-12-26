@@ -5,7 +5,7 @@
   "role": "Backend Developer",
   "location": "Vietnam",
   "photo": "profile/photo.jpg",
-  "photoCrop": { "x": 0.04, "y": 0.08, "size": 0.92 },
+  "photoCrop": { "x": 0.012, "y": 0.012, "size": 0.976 },
 
   "stack": [
     "C#",
