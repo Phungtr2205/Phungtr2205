@@ -5,7 +5,7 @@
   "role": "バックエンド開発者",
   "location": "ベトナム ・ 日本語勉強中",
   "photo": "profile/photo.jpg",
-  "photoCrop": { "x": 0.012, "y": 0.012, "size": 0.976 },
+  "photoCrop": null,
 
   "stack": [
     "C#",
