@@ -50,6 +50,7 @@ async function gql(query, variables = {}) {
 const profileData = await gql(
   `query($login: String!) {
     user(login: $login) {
+      id
       login
       name
       bio
@@ -132,7 +133,7 @@ let cursor = null;
 
 do {
   const result = await gql(
-    `query($login: String!, $cursor: String) {
+    `query($login: String!, $cursor: String, $authorId: ID!) {
       user(login: $login) {
         repositories(
           first: 100
@@ -172,6 +173,23 @@ do {
               }
             }
 
+            defaultBranchRef {
+              target {
+                ... on Commit {
+                  history(first: 20, author: { id: $authorId }) {
+                    nodes {
+                      oid
+                      messageHeadline
+                      committedDate
+                      parents {
+                        totalCount
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
             repositoryTopics(first: 10) {
               nodes {
                 topic {
@@ -183,7 +201,7 @@ do {
         }
       }
     }`,
-    { login, cursor },
+    { login, cursor, authorId: user.id },
   );
 
   const page = result.user.repositories;
@@ -218,7 +236,23 @@ const sortedLanguages = Object.values(languages).sort(
   (a, b) => b.size - a.size,
 );
 
-// 5. Build final data.
+// 5. Latest commits by the user, without the profile repo, merges and messages with no words.
+const recentCommits = repos
+  .filter((repo) => repo.name.toLowerCase() !== login.toLowerCase())
+  .flatMap((repo) =>
+    (repo.defaultBranchRef?.target.history.nodes ?? [])
+      .filter((c) => c.parents.totalCount < 2 && /\p{L}/u.test(c.messageHeadline))
+      .map((c) => ({
+        repo: repo.name,
+        oid: c.oid,
+        message: c.messageHeadline,
+        date: c.committedDate,
+      })),
+  )
+  .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+  .slice(0, 4);
+
+// 6. Build final data.
 const calendar =
   user.contributionsCollection.contributionCalendar;
 
@@ -250,6 +284,7 @@ const out = {
   followers: user.followers.totalCount,
 
   languages: sortedLanguages,
+  recentCommits,
 
   total: calendar.totalContributions,
   weeks: calendar.weeks.map((week) => week.contributionDays),
@@ -276,7 +311,7 @@ const out = {
   })),
 };
 
-// 6. Save JSON.
+// 7. Save JSON.
 const dir = new URL('data/', import.meta.url);
 
 await mkdir(dir, { recursive: true });

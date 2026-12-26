@@ -40,6 +40,7 @@ function sampleData() {
   return {
     commits: 842, pullRequests: 57, issues: 23, stars: 9, repos: 31, followers: 14,
     languages: [['TypeScript', 46], ['JavaScript', 27], ['CSS', 15], ['HTML', 8], ['Shell', 4]].map(([name, size]) => ({ name, size })),
+    recentCommits: [{ repo: 'sample-repo', oid: '0'.repeat(40), message: 'Sample commit message', date: weeks.at(-1)[0].date }],
     total: weeks.flat().reduce((n, d) => n + d.contributionCount, 0),
     weeks,
   };
@@ -158,8 +159,11 @@ function header(t, mode) {
   return card.svg(`${config.name}, ${config.role}, ${config.location}`, css);
 }
 
-function about(t) {
-  const items = config.about;
+const commitDay = (c) => day(c.date.slice(0, 10), true);
+const gitLogAlt = () => `${isSample ? 'Sample data. ' : ''}Latest commits: ${data.recentCommits.map((c) => `${c.message} (${c.repo}, ${commitDay(c)})`).join('; ')}`;
+
+function gitLog(t) {
+  const items = data.recentCommits;
   const height = 100 + items.length * 70;
   const card = new Card(1280, height, t);
   card.add(card.text(32, 46, 'git log --graph', { size: 20, fill: t.muted }));
@@ -169,23 +173,23 @@ function about(t) {
   if (length > 0) card.add(`<line class="branch" x1="46" y1="${cy(0)}" x2="46" y2="${cy(items.length - 1)}" stroke="${t.squares[2]}" stroke-width="4" stroke-dasharray="${length}"/>`);
   items.forEach((item, i) => {
     const delay = 0.3 + i * 0.6;
-    const hash = createHash('sha1').update(item.message).digest('hex').slice(0, 7);
+    const hash = item.oid.slice(0, 7);
+    const date = commitDay(item);
     card.add(card.square(36, cy(i) - 10, 20, t.squares[i === 0 ? 4 : 3], card.anim('pop', delay)));
     let x = 82;
     card.add(card.text(x, cy(i) + 7, hash, { fill: t.squares[3], delay }));
     x += textWidth(hash + ' ', 20);
-    if (i === 0) {
-      const head = '(HEAD -> main)';
-      card.add(card.text(x, cy(i) + 7, head, { weight: 700, delay }));
-      x += textWidth(head + ' ', 20);
-    }
-    const max = Math.floor((1248 - textWidth(item.date, 18) - 32 - x) / 12);
+    const repo = `(${clip(item.repo, 24)})`;
+    card.add(card.text(x, cy(i) + 7, repo, { weight: 700, delay }));
+    x += textWidth(repo + ' ', 20);
+    const max = Math.floor((1248 - textWidth(date, 18) - 32 - x) / 12);
     const lines = wrap(item.message, max, 2);
     lines.forEach((line, n) => card.add(card.text(x, cy(i) + 7 + n * 26, line, { delay })));
-    card.add(card.text(1248, cy(i) + 7, item.date, { size: 18, fill: t.muted, anchor: 'end', delay }));
+    card.add(card.text(1248, cy(i) + 7, date, { size: 18, fill: t.muted, anchor: 'end', delay }));
   });
   const css = `.branch{animation:branch 12s linear infinite both;animation-delay:.3s}@keyframes branch{0%{stroke-dashoffset:${length};opacity:1}${drawn}%,90%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}`;
-  return card.svg(`About: ${items.map((a) => `${a.message} (${a.date})`).join('; ')}`, css);
+  if (isSample) card.sample();
+  return card.svg(gitLogAlt(), css);
 }
 
 function stack(t) {
@@ -383,7 +387,7 @@ const linked = (url, html) => `<a href="${esc(url)}">${html}</a>`;
 const row = (...items) => `<p align="center">${items.join(' ')}</p>`;
 
 await write('header', header);
-await write('about', about);
+if (data.recentCommits.length) await write('git-log', gitLog);
 await write('stack', stack);
 await write('stats', stats);
 await write('languages', languages);
@@ -405,7 +409,7 @@ await write('footer', footer);
 
 const readme = [
   row(picture('header', '100%', `${config.name}. ${config.role}. ${config.location}.`)),
-  row(picture('about', '100%', `About: ${config.about.map((a) => `${a.message} (${a.date})`).join('; ')}`)),
+  ...(data.recentCommits.length ? [row(picture('git-log', '100%', gitLogAlt()))] : []),
   row(picture('stack', '100%', `Stack: ${config.stack.join(', ')}`)),
   row(picture('stats', '49%', statsAlt()), picture('languages', '49%', languagesAlt())),
   row(picture('streak', '100%', streakAlt())),

@@ -7,25 +7,6 @@
   "photo": "profile/photo.jpg",
   "photoCrop": null,
 
-  "about": [
-    {
-      "message": "Replace with what you're building now",
-      "date": "today"
-    },
-    {
-      "message": "Replace with what you're learning",
-      "date": "this week"
-    },
-    {
-      "message": "Replace with something you shipped",
-      "date": "last month"
-    },
-    {
-      "message": "Replace with how you started",
-      "date": "2024"
-    }
-  ],
-
   "stack": [
     "C#",
     ".NET",
