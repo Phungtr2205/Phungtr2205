@@ -45,36 +45,7 @@
     "Vercel"
   ],
 
-  "projects": [
-    {
-      "name": "project-one",
-      "link": "https://github.com/your-username/project-one",
-      "description": "Replace this with one sentence about your first project.",
-      "language": "TypeScript",
-      "tags": ["tag", "tag"]
-    },
-    {
-      "name": "project-two",
-      "link": "https://github.com/your-username/project-two",
-      "description": "Replace this with one sentence about your second project.",
-      "language": "JavaScript",
-      "tags": ["tag", "tag"]
-    },
-    {
-      "name": "project-three",
-      "link": "https://github.com/your-username/project-three",
-      "description": "Replace this with one sentence about your third project.",
-      "language": "CSS",
-      "tags": ["tag", "tag"]
-    },
-    {
-      "name": "project-four",
-      "link": "https://github.com/your-username/project-four",
-      "description": "Replace this with one sentence about your fourth project.",
-      "language": "HTML",
-      "tags": ["tag", "tag"]
-    }
-  ],
+  "projects": [],
 
   "links": [
     {

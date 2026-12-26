@@ -236,25 +236,21 @@ const out = {
     following: user.following.totalCount,
   },
 
-  stats: {
-    commits,
-    pullRequests: user.pullRequests.totalCount,
-    issues: user.issues.totalCount,
-    stars: repos.reduce(
-      (total, repo) => total + repo.stargazerCount,
-      0,
-    ),
-    repos: repos.length,
-    followers: user.followers.totalCount,
-    following: user.following.totalCount,
-  },
+  // render.mjs reads these keys at the top level.
+  commits,
+  pullRequests: user.pullRequests.totalCount,
+  issues: user.issues.totalCount,
+  stars: repos.reduce(
+    (total, repo) => total + repo.stargazerCount,
+    0,
+  ),
+  repos: repos.length,
+  followers: user.followers.totalCount,
 
   languages: sortedLanguages,
 
-  contributions: {
-    total: calendar.totalContributions,
-    weeks: calendar.weeks.map((week) => week.contributionDays),
-  },
+  total: calendar.totalContributions,
+  weeks: calendar.weeks.map((week) => week.contributionDays),
 
   repositories: repos.map((repo) => ({
     name: repo.name,
@@ -290,6 +286,6 @@ await writeFile(
 
 console.log(`Successfully fetched GitHub data for ${login}.`);
 console.log(`Repositories: ${repos.length}`);
-console.log(`Stars: ${out.stats.stars}`);
-console.log(`Contributions: ${out.contributions.total}`);
+console.log(`Stars: ${out.stars}`);
+console.log(`Contributions: ${out.total}`);
 console.log(`Languages: ${sortedLanguages.length}`);

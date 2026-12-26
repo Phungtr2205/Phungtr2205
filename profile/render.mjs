@@ -46,6 +46,13 @@ function sampleData() {
 }
 data ??= sampleData();
 
+// An empty "projects" list in config.json means: show the most recently updated public repos.
+const projects = (config.projects.length ? config.projects : (data.repositories ?? [])
+  .filter((r) => r.name.toLowerCase() !== config.username.toLowerCase())
+  .map((r) => ({ name: r.name, link: r.url, description: r.description ?? '', language: r.primaryLanguage?.name, tags: r.topics }))
+).slice(0, 4);
+const projectAlt = (p) => `${p.name}: ${[p.description, p.language && `Built with ${p.language}.`, p.tags.length && `Tags: ${p.tags.join(', ')}`].filter(Boolean).join(' ')}`;
+
 const LANG_COLORS = { TypeScript: '#3178c6', JavaScript: '#f1e05a', CSS: '#663399', HTML: '#e34c26', Python: '#3572A5', Go: '#00ADD8', Rust: '#dea584', Shell: '#89e051', Vue: '#41b883', Svelte: '#ff3e00', Java: '#b07219', PHP: '#4F5D95' };
 const fmt = (n) => n.toLocaleString('en-US');
 const day = (d, year = false) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', ...(year && { year: 'numeric' }), timeZone: 'UTC' });
@@ -331,10 +338,12 @@ function project(t, p) {
     card.add(`<g ${card.anim('pop', 1.3 + i * 0.2)}><rect x="${x}" y="168" width="${num(w)}" height="26" rx="6" fill="${t.squares[0]}"/>${card.text(x + w / 2, 186, label, { size: 14, anchor: 'middle' })}</g>`);
     x += w + 10;
   });
-  const color = data.languages.find((l) => l.name === p.language)?.color ?? LANG_COLORS[p.language] ?? t.squares[3];
-  card.add(card.square(28, 208, 14, color, card.anim('pop', 1.9)));
-  card.add(card.text(50, 220, p.language, { size: 15, delay: 1.9 }));
-  return card.svg(`${p.name}: ${p.description} ${p.language}. ${p.tags.join(', ')}`);
+  if (p.language) {
+    const color = data.languages.find((l) => l.name === p.language)?.color ?? LANG_COLORS[p.language] ?? t.squares[3];
+    card.add(card.square(28, 208, 14, color, card.anim('pop', 1.9)));
+    card.add(card.text(50, 220, p.language, { size: 15, delay: 1.9 }));
+  }
+  return card.svg(projectAlt(p));
 }
 
 function link(t, l) {
@@ -381,10 +390,10 @@ await write('languages', languages);
 await write('streak', streak);
 await write('projects', projectsHeading);
 const projectCards = [];
-for (const [i, p] of config.projects.slice(0, 4).entries()) {
+for (const [i, p] of projects.entries()) {
   const name = `project-${i + 1}-${slug(p.name)}`;
   await write(name, (t) => project(t, p));
-  projectCards.push(linked(p.link, picture(name, '49%', `${p.name}: ${p.description} Built with ${p.language}. Tags: ${p.tags.join(', ')}`)));
+  projectCards.push(linked(p.link, picture(name, '49%', projectAlt(p))));
 }
 const linkCards = [];
 for (const l of config.links.slice(0, 4)) {
