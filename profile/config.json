@@ -1,0 +1,48 @@
+{
+  "username": "your-username",
+  "name": "YOURNAME",
+  "role": "Full stack developer who builds cinematic portfolio sites",
+  "location": "City, Country",
+
+  "photo": "profile/photo.jpg",
+  "photoCrop": null,
+
+  "about": [
+    { "message": "Replace with what you're building now", "date": "today" },
+    { "message": "Replace with what you're learning", "date": "this week" },
+    { "message": "Replace with something you shipped", "date": "last month" },
+    { "message": "Replace with how you started", "date": "2024" }
+  ],
+
+  "stack": [
+    "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "HTML5", "CSS", "Tailwind CSS",
+    "Three.js", "GSAP", "Figma", "Git", "Docker", "PostgreSQL", "MongoDB", "Vercel"
+  ],
+
+  "projects": [
+    { "name": "project-one", "link": "https://github.com/your-username/project-one", "description": "Replace this with one sentence about your first project.", "language": "TypeScript", "tags": ["tag", "tag"] },
+    { "name": "project-two", "link": "https://github.com/your-username/project-two", "description": "Replace this with one sentence about your second project.", "language": "JavaScript", "tags": ["tag", "tag"] },
+    { "name": "project-three", "link": "https://github.com/your-username/project-three", "description": "Replace this with one sentence about your third project.", "language": "CSS", "tags": ["tag", "tag"] },
+    { "name": "project-four", "link": "https://github.com/your-username/project-four", "description": "Replace this with one sentence about your fourth project.", "language": "HTML", "tags": ["tag", "tag"] }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/your-handle" },
+    { "label": "GitHub", "url": "https://github.com/your-username" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-handle" },
+    { "label": "Email", "url": "mailto:you@example.com" }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F7C6BF", "#F3A59C", "#F08A80", "#E94B48", "#E1141A", "#9A0B10", "#4E0508"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#3D0A0E", "#5A0D12", "#9A1218", "#C4161C", "#E1141A", "#FF5A5E", "#FFC2BC"]
+    }
+  }
+}
