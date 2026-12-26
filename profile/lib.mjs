@@ -14,7 +14,8 @@ const covers = (subset, cp) => ranges[subset].split(',').some((r) => {
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const num = (n) => +n.toFixed(2);
-export const textWidth = (s, size) => [...s].length * size * 0.6; // monospace advance
+// Monospace advance; Japanese characters are a full em wide.
+export const textWidth = (s, size) => [...s].reduce((n, c) => n + (c >= '\u2E80' ? 1 : 0.6), 0) * size;
 export const clip = (s, max) => ([...s].length > max ? [...s].slice(0, max - 1).join('') + '…' : s);
 
 export function wrap(s, max, lines) {
@@ -90,7 +91,7 @@ export class Card {
       drop: loop('drop', '0%{opacity:0;transform:translateY(-90px)}4%{opacity:1;transform:translateY(5px)}6%,90%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}'),
     };
     const style = faces +
-      `text{font-family:${[...families].join(',') || 'monospace'},monospace;white-space:pre}` +
+      `text{font-family:${[...families].join(',') || 'monospace'},'Yu Gothic','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',monospace;white-space:pre}` +
       [...this.css].map((k) => kinds[k] ?? '').join('') + extraCss +
       '@media (prefers-reduced-motion:reduce){*{animation:none!important}}';
     const { width: w, height: h, theme: t } = this;

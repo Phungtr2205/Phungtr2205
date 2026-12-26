@@ -73,6 +73,7 @@ const ALIASES = { 'next.js': 'nextdotjs', 'node.js': 'nodedotjs', 'three.js': 't
 const LINE_ICONS = {
   email: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6M12 13c0-3 5-3 5 0v4"/>',
+  location: '<path d="M12 21c-4-5-7-8-7-11.5a7 7 0 0 1 14 0c0 3.5-3 6.5-7 11.5z"/><circle cx="12" cy="9.5" r="2.5"/>',
   code: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/>',
 };
 function logo(name, x, y, size, color) {
@@ -154,9 +155,15 @@ function header(t, mode) {
   card.add(`<defs><clipPath id="name">${clipRects}</clipPath><linearGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>`);
   card.add(`<g clip-path="url(#name)"><rect class="sweep" x="${x0 - 140}" y="${y0}" width="140" height="176" fill="url(#glow)" opacity="0"/></g>`);
 
-  wrap(config.role, 56, 2).forEach((line, i) => card.add(card.text(x0, 284 + i * 32, line, { size: 24, weight: 700, delay: 4.6 + i * 0.2 })));
-  card.add(card.text(x0, 368, clip(config.location, 60), { size: 20, fill: t.muted, delay: 5 }));
+  const role = clip(config.role, 54);
+  const size = Math.min(44, Math.floor(816 / (textWidth(role, 1) + 0.7))); // long roles shrink to fit one line
+  card.add(card.text(x0, 280, '$ whoami', { fill: t.muted, delay: 4.2 }));
+  card.add(card.text(x0, 336, role, { size, weight: 700, delay: 4.6 }));
+  card.add(`<g ${card.anim('fade', 4.6)}><rect class="cursor" x="${num(x0 + textWidth(role, size) + size * 0.2)}" y="${num(336 - size * 0.78)}" width="${num(size * 0.5)}" height="${num(size * 0.95)}" rx="3" fill="${t.squares[3]}"/></g>`);
+  card.add(`<g ${card.anim('fade', 5)}>${logo('location', x0 - 3, 361, 24, t.squares[3])}</g>`);
+  card.add(card.text(x0 + 30, 380, clip(config.location, 60), { size: 22, fill: t.muted, delay: 5 }));
   const css = extraCss(card) +
+    '.cursor{animation:cursor 1s steps(1) infinite}@keyframes cursor{50%{opacity:0}}' +
     '.noise{animation:noise 13s infinite both}@keyframes noise{0%{opacity:0}3%,19%{opacity:1}27%,100%{opacity:0}}' +
     '.sweep{animation:sweep 13s infinite both}@keyframes sweep{0%,39%{opacity:0;transform:translateX(0)}40%{opacity:1}56%{opacity:1;transform:translateX(956px)}57%,100%{opacity:0;transform:translateX(956px)}}';
   return card.svg(`${config.name}, ${config.role}, ${config.location}`, css);
