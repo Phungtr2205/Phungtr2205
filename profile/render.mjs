@@ -65,7 +65,7 @@ for (const icon of Object.values(icons)) {
   byName.set(icon.slug, icon);
   byName.set(icon.title.toLowerCase(), icon);
 }
-const ALIASES = { 'next.js': 'nextdotjs', 'node.js': 'nodedotjs', 'three.js': 'threedotjs', 'vue.js': 'vuedotjs', html: 'html5', email: null };
+const ALIASES = { 'next.js': 'nextdotjs', 'node.js': 'nodedotjs', 'three.js': 'threedotjs', 'vue.js': 'vuedotjs', html: 'html5', email: null, 'c#': null, 'asp.net core': 'dotnet', 'ef core': 'dotnet' };
 const LINE_ICONS = {
   email: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6M12 13c0-3 5-3 5 0v4"/>',

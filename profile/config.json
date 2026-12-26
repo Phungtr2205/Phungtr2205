@@ -2,7 +2,7 @@
 {
   "username": "Phungtr2205",
   "name": "PHUNG",
-  "role": "Developer",
+  "role": "Backend Developer",
   "location": "Vietnam",
   "photo": "profile/photo.jpg",
   "photoCrop": null,
@@ -27,22 +27,18 @@
   ],
 
   "stack": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
-    "HTML5",
-    "CSS",
-    "Tailwind CSS",
-    "Three.js",
-    "GSAP",
-    "Figma",
-    "Git",
-    "Docker",
+    "C#",
+    ".NET",
+    "ASP.NET Core",
+    "EF Core",
     "PostgreSQL",
-    "MongoDB",
-    "Vercel"
+    "SQL Server",
+    "Docker",
+    "xUnit",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Git"
   ],
 
   "projects": [],

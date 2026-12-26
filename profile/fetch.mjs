@@ -195,10 +195,12 @@ do {
     : null;
 } while (cursor);
 
-// 4. Aggregate programming languages across all repositories.
+// 4. Aggregate programming languages, leaving out the profile repo (these card scripts).
 const languages = {};
 
 for (const repo of repos) {
+  if (repo.name.toLowerCase() === login.toLowerCase()) continue;
+
   for (const { size, node } of repo.languages.edges) {
     if (!languages[node.name]) {
       languages[node.name] = {
