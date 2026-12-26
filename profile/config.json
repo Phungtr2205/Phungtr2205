@@ -13,7 +13,9 @@
     "C++",
     "PostgreSQL",
     "SQL Server",
-    "Docker"
+    "Docker",
+    "Redis",
+    "Git"
   ],
 
   "projects": [],
