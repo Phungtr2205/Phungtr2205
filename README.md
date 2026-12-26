@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: C#, JavaScript, C++, PostgreSQL, SQL Server, Docker, Redis, Git"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 451 commits, 37 PRs, 0 issues, 0 stars, 6 repos, 0 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 90%, JavaScript 7%, C++ 2%, HTML 1%, Other &lt;1%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 452 commits, 37 PRs, 0 issues, 0 stars, 6 repos, 0 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 90%, JavaScript 7%, C++ 2%, HTML 1%, Other &lt;1%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 220 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 221 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture></p>
 
