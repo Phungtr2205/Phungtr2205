@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: C#, .NET, ASP.NET Core, EF Core, PostgreSQL, SQL Server, Docker, xUnit, JavaScript, React, Tailwind CSS, Git"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 444 commits, 37 PRs, 0 issues, 0 stars, 5 repos, 0 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 92%, JavaScript 8%, Dockerfile &lt;1%, HTML &lt;1%, Other &lt;1%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 445 commits, 37 PRs, 0 issues, 0 stars, 5 repos, 0 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 92%, JavaScript 8%, Dockerfile &lt;1%, HTML &lt;1%, Other &lt;1%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 212 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 213 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture></p>
 
