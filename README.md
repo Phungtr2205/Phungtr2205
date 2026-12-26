@@ -1,19 +1,120 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="YOURNAME. Full stack developer who builds cinematic portfolio sites. City, Country."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Replace with what you're building now (today); Replace with what you're learning (this week); Replace with something you shipped (last month); Replace with how you started (2024)"></picture></p>
+<!-- HEADER -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+    <img src="profile/cards/header-light.svg" width="100%" alt="PHUNG - Full Stack Developer from Vietnam">
+  </picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, React, Next.js, Node.js, HTML5, CSS, Tailwind CSS, Three.js, GSAP, Figma, Git, Docker, PostgreSQL, MongoDB, Vercel"></picture></p>
+<!-- ABOUT -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+    <img src="profile/cards/about-light.svg" width="100%" alt="About Phung">
+  </picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. GitHub stats: 842 commits, 57 PRs, 23 issues, 9 stars, 31 repos, 14 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages: TypeScript 46%, JavaScript 27%, CSS 15%, HTML 8%, Other 4%"></picture></p>
+<!-- TECH STACK -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+    <img src="profile/cards/stack-light.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, Node.js, HTML5, CSS, Tailwind CSS, Three.js, GSAP, Figma, Git, Docker, PostgreSQL, MongoDB, Vercel">
+  </picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. Past year: 888 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 18 days (Feb 11 to Feb 28, 2026)."></picture></p>
+<!-- GITHUB STATS -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+    <img src="profile/cards/stats-light.svg" width="49%" alt="GitHub statistics for Phungtr2205">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+    <img src="profile/cards/languages-light.svg" width="49%" alt="Programming languages">
+  </picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture></p>
+<!-- STREAK -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="GitHub contribution streak">
+  </picture>
+</p>
 
-<p align="center"><a href="https://github.com/your-username/project-one"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-project-one-dark.svg"><img src="profile/cards/project-1-project-one-light.svg" width="49%" alt="project-one: Replace this with one sentence about your first project. Built with TypeScript. Tags: tag, tag"></picture></a> <a href="https://github.com/your-username/project-two"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-project-two-dark.svg"><img src="profile/cards/project-2-project-two-light.svg" width="49%" alt="project-two: Replace this with one sentence about your second project. Built with JavaScript. Tags: tag, tag"></picture></a></p>
+<!-- PROJECTS -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">
+    <img src="profile/cards/projects-light.svg" width="100%" alt="Featured projects">
+  </picture>
+</p>
 
-<p align="center"><a href="https://github.com/your-username/project-three"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-project-three-dark.svg"><img src="profile/cards/project-3-project-three-light.svg" width="49%" alt="project-three: Replace this with one sentence about your third project. Built with CSS. Tags: tag, tag"></picture></a> <a href="https://github.com/your-username/project-four"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-project-four-dark.svg"><img src="profile/cards/project-4-project-four-light.svg" width="49%" alt="project-four: Replace this with one sentence about your fourth project. Built with HTML. Tags: tag, tag"></picture></a></p>
+<!-- PROJECT ONE -->
+<p align="center">
+  <a href="https://github.com/Phungtr2205">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-project-one-dark.svg">
+      <img src="profile/cards/project-1-project-one-light.svg" width="49%" alt="Project one">
+    </picture>
+  </a>
+  <a href="https://github.com/Phungtr2205">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-project-two-dark.svg">
+      <img src="profile/cards/project-2-project-two-light.svg" width="49%" alt="Project two">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><a href="https://instagram.com/your-handle"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a> <a href="https://github.com/your-username"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/your-handle"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:you@example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a></p>
+<!-- PROJECT TWO -->
+<p align="center">
+  <a href="https://github.com/Phungtr2205">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-project-three-dark.svg">
+      <img src="profile/cards/project-3-project-three-light.svg" width="49%" alt="Project three">
+    </picture>
+  </a>
+  <a href="https://github.com/Phungtr2205">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-project-four-dark.svg">
+      <img src="profile/cards/project-4-project-four-light.svg" width="49%" alt="Project four">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture></p>
+<!-- SOCIAL LINKS -->
+<p align="center">
+  <a href="https://instagram.com/p_tr.052">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg">
+      <img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram">
+    </picture>
+  </a>
+  <a href="https://github.com/Phungtr2205">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">
+      <img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/your-handle">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">
+      <img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn">
+    </picture>
+  </a>
+  <a href="mailto:you@example.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
+      <img src="profile/cards/link-email-light.svg" width="23%" alt="Email">
+    </picture>
+  </a>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+    <img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date.">
+  </picture>
+</p>
