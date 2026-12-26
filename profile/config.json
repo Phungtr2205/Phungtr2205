@@ -9,19 +9,11 @@
 
   "stack": [
     "C#",
-    ".NET",
-    "ASP.NET Core",
-    "EF Core",
+    "JavaScript",
+    "C++",
     "PostgreSQL",
     "SQL Server",
-    "Docker",
-    "xUnit",
-    "JavaScript",
-    "React",
-    "Tailwind CSS",
-    "Git",
-    "C++",
-    "Arduino"
+    "Docker"
   ],
 
   "projects": [],
