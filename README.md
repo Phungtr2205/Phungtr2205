@@ -6,7 +6,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-d01f2584-dark.svg"><img src="profile/cards/stats-15023d13-light.svg" width="49%" alt="GitHub stats: 456 commits, 37 PRs, 0 issues, 0 stars, 6 repos, 0 followers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-c31d7a86-dark.svg"><img src="profile/cards/languages-dc2e7a43-light.svg" width="49%" alt="Languages: C# 90%, JavaScript 7%, C++ 2%, HTML 1%, Other &lt;1%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ce420756-dark.svg"><img src="profile/cards/streak-46dfd8c4-light.svg" width="100%" alt="Past year: 225 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-660dd437-dark.svg"><img src="profile/cards/streak-a69c39d8-light.svg" width="100%" alt="Past year: 225 contributions. Current streak 1 day (Dec 26 to Dec 26, 2026). Longest streak 5 days (Sep 30 to Oct 4, 2026)."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-6cc824b9-dark.svg"><img src="profile/cards/projects-22d0586f-light.svg" width="100%" alt="Projects"></picture></p>
 
