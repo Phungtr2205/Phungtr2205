@@ -23,7 +23,7 @@
   "links": [
     {
       "label": "Instagram",
-      "url": "https://instagram.com/your-handle"
+      "url": "https://www.instagram.com/p_tr.052/"
     },
     {
       "label": "GitHub",
@@ -31,57 +31,57 @@
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/your-handle"
+      "url": "https://www.linkedin.com/in/ph%E1%BB%A5ng-tr%E1%BA%A7n-4b211924b/"
     },
     {
       "label": "Email",
-      "url": "mailto:you@example.com"
+      "url": "mailto:phungtr59@gmail.com"
     }
   ],
 
   "colors": {
     "light": {
       "card": "#FFFFFF",
-      "border": "#C9DAF2",
-      "text": "#05070D",
-      "muted": "#4A5A73",
+      "border": "#C9E8D3",
+      "text": "#050D08",
+      "muted": "#4A6353",
       "squares": [
-        "#E3ECF8",
-        "#B6D4FE",
-        "#6EA8FE",
-        "#0D6EFD",
-        "#0A3D91"
+        "#E3F5E9",
+        "#A9E5BC",
+        "#5CCB80",
+        "#15803D",
+        "#14532D"
       ],
       "portrait": [
-        "#B6D4FE",
-        "#8FBCFE",
-        "#6EA8FE",
-        "#3D8BFD",
-        "#0D6EFD",
-        "#0A3D91",
-        "#06142B"
+        "#A9E5BC",
+        "#83D89E",
+        "#5CCB80",
+        "#2FA65A",
+        "#15803D",
+        "#14532D",
+        "#052010"
       ]
     },
     "dark": {
-      "card": "#05070D",
-      "border": "#16294A",
-      "text": "#F0F6FF",
-      "muted": "#8CA3C4",
+      "card": "#050D08",
+      "border": "#163A25",
+      "text": "#F0FFF5",
+      "muted": "#8CB89C",
       "squares": [
-        "#0E1A2E",
-        "#0B3A7A",
-        "#1158C7",
-        "#1F7AFF",
-        "#6CB6FF"
+        "#0E2417",
+        "#0F5A2C",
+        "#178A41",
+        "#22C55E",
+        "#86EFAC"
       ],
       "portrait": [
-        "#0A2347",
-        "#0B3A7A",
-        "#1158C7",
-        "#1F6FEB",
-        "#388BFD",
-        "#79C0FF",
-        "#CAE8FF"
+        "#0A3319",
+        "#0F5A2C",
+        "#178A41",
+        "#1EA34C",
+        "#3CCB6E",
+        "#8DEBAC",
+        "#D3FBDF"
       ]
     }
   }
